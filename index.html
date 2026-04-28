@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--Basic page setup-->
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--Title shown in browser tab-->
+   <title>TaskFlow Task Manager</title>
+
+   <!--Connects the CSS file-->
+   <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   <!--Main Container-->
+   <main class="container">
+
+      <!--We put tasks in here-->
+      <section class="card">
+         <h1>TaskFlow Task Manager</h1>
+
+         <!--Short description of the app-->
+         <p class="subtitle">Organize your tasks by priority, importance, and completion status.</p>
+
+         <!--Form we use to create tasks-->
+         <form id="taskForm">
+
+            <!--Input for task name-->
+            <label for="taskName">Task Name</label>
+            <input type="text" id="taskName" placeholder="Enter a task">
+
+            <!--Dropdown for priority selection-->
+            <label for="priority">Priority</label>
+            <select id="priority">
+               <option value="High">High</option>
+               <option value="Medium">Medium</option>
+               <option value="Low">Low</option>
+            </select>
+
+            <!--Checkboxes for task status-->
+            <div class="checkbox-row">
+
+               <!--Marks task as important-->
+               <label>
+                  <input type="checkbox" id="important">
+                  Important
+               </label>
+
+               <!--Marks task as completed-->
+               <label>
+                  <input type="checkbox" id="completed">
+                  Completed
+               </label>
+            </div>
+
+            <!--Button to submit the form-->
+            <button type="submit">Add Task</button>
+
+            <!--Displays error messages if input is invalid-->
+            <p id="errorMessage"></p>
+         </form>
+      </section>
+
+      <!--Section where tasks get displayed-->
+      <section class="card">
+         <h2>Your Tasks</h2>
+
+         <!--Tasks will be added here dynamically with JavaScript-->
+         <div id="taskmanager"></div>
+      </section>
+   </main>
+
+   <!--Connects the JavaScript file-->
+   <script src="script.js"></script>
+</body>
+</html>
